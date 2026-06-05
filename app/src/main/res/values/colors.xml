@@ -1,0 +1,8 @@
+<resources>
+    <color name="quest_purple">#6A1B9A</color>
+    <color name="quest_gold">#FFB300</color>
+    <color name="quest_bg">#12091F</color>
+    <color name="quest_card">#1F1235</color>
+    <color name="quest_success">#66BB6A</color>
+    <color name="quest_text">#F7F1FF</color>
+</resources>
